@@ -1,5 +1,7 @@
 # tts-comparison
 
+> **Archived 2026-12-29.** This project moved to [bevry-vibes/democratic-lingual](https://github.com/bevry-vibes/democratic-lingual) under [`speech/`](https://github.com/bevry-vibes/democratic-lingual/tree/main/speech). The full history is preserved there.
+
 An open-weights text-to-speech showdown, run on an Apple-Silicon MacBook (CPU, no CUDA) to pick the voice for [Sumba Bisa](https://github.com/bevry-vibes/sumba-bisa) — a local-first English-learning app for Indonesian/Sumba speakers whose 194-word dictionary needed natural, consistent, offline word audio.
 
 **Trigger:** the original Piper (`en_GB-alan-low`, 16 kHz) voice sounded machine-like with a metallic resonance. This repo benchmarks every credible open-weights replacement from the [Artificial Analysis open-weights TTS leaderboard](https://artificialanalysis.ai/text-to-speech/leaderboard/provider-voice/open-weights) and community lists, on identical sample text, auditioned by human ear.
